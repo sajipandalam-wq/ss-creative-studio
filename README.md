@@ -19,6 +19,12 @@ SS Creative Studio makes AI-generated images, animations and short videos for so
 
 ---
 
+## 🛠️ Projects
+
+- **[World Time Board](https://github.com/sajipandalam-wq/world-time-board)**: a world clock widget for Android and iPhone. Dubai, Kochi and New York with landmark pictures by day and night, flags, live clocks and weather.
+
+---
+
 ## 📲 Follow
 
 | Platform | Link |
